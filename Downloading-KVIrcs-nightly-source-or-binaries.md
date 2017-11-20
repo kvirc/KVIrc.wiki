@@ -2,7 +2,7 @@
 
 | OS                          | Details                                                                  |
 | :-------------------------: | :----------------------------------------------------------------------: |
-| ![img-windows][img-windows] | [AppVeyor Artifacts](https://git.io/v5GYq)                               | 
+| ![img-windows][img-windows] | [Windows nightlies](#windows-appveyor-artifacts-instructions)            | 
 | ![img-apple][img-apple]     | [kvirc.staticfox.net](https://kvirc.staticfox.net)                       | 
 | ![img-ubuntu][img-ubuntu]   | [KVIrc Official PPA](https://launchpad.net/~kvirc/+archive/ubuntu/kvirc) |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/jessie/ jessie main```                |
