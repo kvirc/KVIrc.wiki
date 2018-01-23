@@ -6,9 +6,10 @@ First of all, to create an useful backtrace you need to compile KVIrc with debug
 To download a git copy of KVIrc, please refer to INSTALL file.
 Note that if you already have KVIrc installed, you'd better uninstall it before installing this new version to avoid multiple installations to interfere one each other.
 
-Enter the KVIrc source directory and proceed with a normal compilation; the only more thing you have to care is to pass the -DDEBUG=1 flag to CMake:
+Download the KVIrc source code from git and proceed with a normal compilation; the only more thing you have to care is to pass the -DDEBUG=1 flag to CMake:
 
 ```
+git clone https://github.com/kvirc/KVIrc.git kvirc-trunk
 cd kvirc-trunk
 mkdir build
 cd build
