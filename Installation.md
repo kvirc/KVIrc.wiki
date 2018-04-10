@@ -6,8 +6,8 @@
 2.  [Configuring the Environment](#configure)
 3.  [Interactive Mode](#interactive)
 4.  [Compiling](#compile)
-5.  [Compiling on OS X](#compile-mac)
-6.  [Compiling on Win32](#compile-win)
+5.  [Compiling on macOS](#compile-mac)
+6.  [Compiling on Windows](#compile-win)
 7.  [Hacker-level Installation](#hacker)
 8.  [Creating a KVIrc Package](#package)
 
