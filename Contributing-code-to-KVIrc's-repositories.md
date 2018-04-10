@@ -75,7 +75,7 @@ It also allows any interested **KVIrc development Team** members the opportunity
 ## KVIrc Style Tips and Guidelines
 
 ### Guidelines
-** When in doubt or in cases not covered below please consult the guidelines outlined in this section.
+** When in doubt or in cases not covered below please consult the guidelines outlined in this section. **
 
 - For capitalization guidelines see: https://techbase.kde.org/Projects/Usability/HIG/Capitalization
 - For tooltip guidelines see: https://techbase.kde.org/Projects/Usability/HIG/Tooltip
@@ -92,7 +92,7 @@ Note: We refer to the KDE guidelines, this is mostly out of convenience (because
 - Define a title text that reflects the dialog type / message being conveyed, avoid vague titles.
 
 ### Menu Bars
-- Menus have specific locations in menu bars, see the style guide above **.
+- Menus have specific locations in menu bars, see the style guide above.
 
 
 ### Menus
@@ -110,15 +110,15 @@ Note: We refer to the KDE guidelines, this is mostly out of convenience (because
 
 
 ### Selector Widgets
-- Bool selector labels should follow the capitalization guidelines above ** e.g. *Enable debug output*.
+- Bool selector labels should follow the capitalization guidelines above, e.g. *Enable debug output*.
 - String/file path/integer selectors should have labels with a colon ":" appended at the end, e.g. *Comment:*.
-- QGroupBox text header should follow the capitalization guidelines above ** e.g. *Use Filtering For*.
+- QGroupBox text header should follow the capitalization guidelines above, e.g. *Use Filtering For*.
 - Config selector tooltips sentences should terminate with a fullstop (period).
   Use formatting like <br> except for separating sections.
 
 
 ### Buttons
-- Button text should also follow the capitalization guidelines above ** e.g. *A Button*, not *A button*.
+- Button text should also follow the capitalization guidelines above, e.g. *A Button*, not *A button*.
 - Common labels are:
 	&OK
 	&Apply
@@ -134,8 +134,8 @@ Note: We refer to the KDE guidelines, this is mostly out of convenience (because
 	Kill the current user. (use singular tense verb i.e. *Kill*, not *Kills*)
 
 - If the button has no text (i.e. KVIrc's existing server dialog), the tooltip should be the *Label text*
-  however tooltip should follow the capitalization guidelines above **.
-- Tooltips that contain a header label, can contain <center><center> formatting, try to be consistent with the current style of similar dialogs.
-- Tooltips main text should be always left aligned, make use of newlines (/n) or line breaks (<br>) type formatting to improve sentence flow.
-- Buttons are best placed in a QHBox.
+  however tooltip should follow the capitalization guidelines above.
+- Tooltips that contain a header label, can contain `<center><center>` formatting, try to be consistent with the current style of similar dialogs.
+- Tooltips main text should be always left aligned, make use of newlines (`/n`) or line breaks (`<br>`) type formatting to improve sentence flow.
+- Buttons are best placed in a `QHBox`.
 - Try to keep button names short and concise.
