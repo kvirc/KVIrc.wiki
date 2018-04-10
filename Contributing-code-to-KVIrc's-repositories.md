@@ -75,7 +75,7 @@ It also allows any interested **KVIrc development Team** members the opportunity
 ## KVIrc Style Tips and Guidelines
 
 ### Guidelines
-** When in doubt or in cases not covered below please consult the guidelines outlined in this section. **
+**When in doubt or in cases not covered below please consult the guidelines outlined in this section.**
 
 - For capitalization guidelines see: https://techbase.kde.org/Projects/Usability/HIG/Capitalization
 - For tooltip guidelines see: https://techbase.kde.org/Projects/Usability/HIG/Tooltip
@@ -98,12 +98,12 @@ Note: We refer to the KDE guidelines, this is mostly out of convenience (because
 ### Menus
 - Menu item(s) test should follow the capitalization guidelines above e.g. *An Item*, not *An item*.
 - Common items are:
-	Cu&t
-	&Copy
-	&Paste
-	Clear
-	&Open...
-	&Save As...
+	* `Cu&t`
+	* `&Copy`
+	* `&Paste`
+	* `Clear`
+	* `&Open...`
+	* `&Save As...`
 
 - Items that open a dialog or otherwise require confirmation or additional
   information should have ellipses (...) immediately following their text with no spaces.
@@ -120,14 +120,14 @@ Note: We refer to the KDE guidelines, this is mostly out of convenience (because
 ### Buttons
 - Button text should also follow the capitalization guidelines above, e.g. *A Button*, not *A button*.
 - Common labels are:
-	&OK
-	&Apply
-	Cancel
-	&New
-	&Add...
-	Re&move
-	&Close
-	&Browse...
+	* `&OK`
+	* `&Apply`
+	* `Cancel`
+	* `&New`
+	* `&Add...`
+	* `Re&move`
+	* `&Close`
+	* `&Browse...`
 
 - Button QToolTips should be a description of its function, and end with a fullstop (period) like:
 	Accept all changes, and close this dialog.
