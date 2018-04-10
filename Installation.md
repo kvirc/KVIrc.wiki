@@ -321,13 +321,13 @@ In this case you should be OK since KDE requires its library dir to be in /etc/l
 
 # Compiling on macOS
 
-See the detailed guide [on our Wiki](https://github.com/kvirc/KVIrc/wiki/Compiling-KVIrc-from-git-on-macOS-Sierra).
+See the detailed guide [on our wiki](https://github.com/kvirc/KVIrc/wiki/Compiling-KVIrc-on-macOS).
 
 <a name="compile-win"></a>
 
 # Compiling on Windows
 
-There is a detailed compilation and installation how-to for Win32 systems located in the doc/ directory. It's named INSTALL-Win32.txt
+See the detailed guide [on our wiki](https://github.com/kvirc/KVIrc/wiki/Compiling-KVIrc-on-Windows).
 
 <a name="hacker"></a>
 
