@@ -1,5 +1,4 @@
-# Porting scripts to Kvirc4
-This is a quick list of things you should take care of when porting kvs scripts from kvirc3 to kvirc4:
+This is a quick list of things you should take care of when porting kvs scripts from KVIrc 3 to KVIrc 4:
 
 ## List of function names that have changed:
 
