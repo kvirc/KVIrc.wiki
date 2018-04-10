@@ -7,7 +7,7 @@ The main task is obviously code writing. The development of the KVIrc core and e
 The KVIrc GUI uses the Qt library (and if defined KDE) thus some knowledge of these libraries might be needed too. There are many areas of interest in the source tree: networking, cryptography, data compression, language parsers, etc.
 Every level of contribution is precious: from two-line patches to core feature implementation and maintenance.
 
-For more information read [Contributing code to KVIrc's-repository](https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repository)
+For more information read [Contributing code to KVIrc's-repository](https://github.com/kvirc/KVIrc/wiki/Contributing-code-to-KVIrc's-repositories)
 
 #### Contributing scripts or addons
 
