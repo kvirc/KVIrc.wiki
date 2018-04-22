@@ -19,8 +19,7 @@
 
 ##### Related
 
-* [KVIrc - Project FAQ][related0]
-* [Further information][related1]
+* [Further information][related0]
 
 #
 
@@ -34,11 +33,10 @@
 [howto1]: https://github.com/kvirc/KVIrc/wiki/Submitting-a-bug-report
 [howto2]: https://github.com/kvirc/KVIrc/wiki/Use-namespaces-to-organise-aliases
 [howto3]: https://github.com/kvirc/KVIrc/wiki/Keyboard-shortcuts
-[howto4]: https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-Kvirc4
+[howto4]: https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-KVIrc-4
 [howto5]: https://github.com/kvirc/KVIrc/wiki/Updating-KVIrc's-translations
 [howto6]: https://github.com/kvirc/KVIrc/wiki/Grabbing-a-useful-backtrace
 [howto7]: https://github.com/kvirc/KVIrc/wiki/commands
 [howto8]: https://github.com/kvirc/KVIrc/wiki/tutorials
 
-[related0]: https://github.com/kvirc/KVIrc/blob/master/doc/FAQ
-[related1]: https://github.com/kvirc/KVIrc/tree/master/doc
+[related0]: https://github.com/kvirc/KVIrc/tree/master/doc
