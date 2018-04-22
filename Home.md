@@ -57,7 +57,7 @@ From [reporting bugs][issues], [proposing new features][issues-new], browsing th
 [howto1]: https://github.com/kvirc/KVIrc/wiki/Submitting-a-bug-report
 [howto2]: https://github.com/kvirc/KVIrc/wiki/Use-namespaces-to-organise-aliases
 [howto3]: https://github.com/kvirc/KVIrc/wiki/Keyboard-shortcuts
-[howto4]: https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-Kvirc4
+[howto4]: https://github.com/kvirc/KVIrc/wiki/Porting-scripts-to-Kvirc-4
 [howto5]: https://github.com/kvirc/KVIrc/wiki/Updating-KVIrc's-translations
 [howto6]: https://github.com/kvirc/KVIrc/wiki/Grabbing-a-useful-backtrace
 [howto7]: https://github.com/kvirc/KVIrc/wiki/commands
