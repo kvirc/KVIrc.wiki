@@ -58,7 +58,7 @@ $ wget https://github.com/kvirc/KVIrc/archive/master.tar.gz
 
 ##### **Compiling: notes and information**
 
-If your preferred OS is not listed above, refer to the [Linux INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL.txt) or [OS X INSTALL](https://github.com/kvirc/KVIrc/blob/master/doc/INSTALL-MacOS.txt) files for compilations instructions.
+If your preferred OS is not listed above, refer to the [generic building instructions](https://github.com/kvirc/KVIrc/wiki/installation) article. We also have an article on [how to compile for macOS](https://github.com/kvirc/KVIrc/wiki/Compiling-KVIrc-on-macOS).
 
 Alternatively if you are familiar with source code packaging and providing / maintaining repositories for your preferred distro(s), you could instead help us extend the availability list above.
 
