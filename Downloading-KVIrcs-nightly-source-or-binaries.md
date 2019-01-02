@@ -3,7 +3,7 @@
 | OS                          | Details                                                                  |
 | :-------------------------: | :----------------------------------------------------------------------: |
 | ![img-windows][img-windows] | [Windows nightlies](#windows-appveyor-artifacts-instructions)            | 
-| ![img-apple][img-apple]     | [kvirc.staticfox.net](https://kvirc.staticfox.net)                       | 
+| ![img-apple][img-apple]     | [http://kvirc.asokolov.org/macos/](http://kvirc.asokolov.org/macos/)                       | 
 | ![img-ubuntu][img-ubuntu]   | [KVIrc Official PPA](https://launchpad.net/~kvirc/+archive/ubuntu/kvirc) |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/jessie/ jessie main```                |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/stretch/ stretch main```              |
