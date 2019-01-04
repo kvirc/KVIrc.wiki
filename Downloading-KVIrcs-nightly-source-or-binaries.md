@@ -2,21 +2,13 @@
 
 | OS                          | Details                                                                  |
 | :-------------------------: | :----------------------------------------------------------------------: |
-| ![img-windows][img-windows] | [Windows nightlies](#windows-appveyor-artifacts-instructions)            | 
-| ![img-apple][img-apple]     | [http://kvirc.asokolov.org/macos/](http://kvirc.asokolov.org/macos/)                       | 
+| ![img-windows][img-windows] | https://nightly.kvirc.net/                                               | 
+| ![img-apple][img-apple]     | https://nightly.kvirc.net/                                               | 
 | ![img-ubuntu][img-ubuntu]   | [KVIrc Official PPA](https://launchpad.net/~kvirc/+archive/ubuntu/kvirc) |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/jessie/ jessie main```                |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/stretch/ stretch main```              |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/buster/ buster main```                |
 | ![img-debian][img-debian]   | ```deb http://notesalexp.org/kvirc/sid/ sid main```                      |
-
-
-#### Windows Appveyor artifacts instructions
-1. Visit [Appveyor Artifacts](https://ci.appveyor.com/project/DarthGandalf/kvirc/branch/master)  
-2. Select the build you're interested in. You can choose between **debug** and **release** builds, both 32-bit (x86) or 64-bit (x86_64).  
-3. Click on the **_Artifacts_** tab located on the right.  
-4. Click on the installer to download it.  
- File link looks like e.g. ```KVIrc-4.9.2-dev-git-7162-g5d1b8667f-x86_64.exe``` (with diff build nr/hash)
 
 
 #### Ubuntu instructions
