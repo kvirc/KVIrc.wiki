@@ -10,7 +10,7 @@
 
 4. Run CMake, telling it where Qt is installed:
 
- 	`ccmake -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/ ..`
+ 	`cmake -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/ ..`
 
  This folder might change in the future, Homebrew tells you where Qt 5 is going to be installed, so just read its output.
 
