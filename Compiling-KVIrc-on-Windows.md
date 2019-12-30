@@ -135,9 +135,7 @@ Prerequisites
   at http://www.activestate.com/activepython/downloads/ .
   You want the "Free Community Edition" package.
 
-  Please note that we are currently supporting the 2.x version of python
-  (currently 2.6). Python3000 (aka python3k) is not backwards compatible
-  and supported by now.
+  Only Python 3 is supported.
 
 - GNU GetText for Win32
 
