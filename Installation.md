@@ -17,16 +17,16 @@
 
 In order to compile KVIrc you need at least these software libraries:
 
-*   [Qt GUI Toolkit](http://www.kvirc.net/?id=install&lang=en#qt) - <a>http://qt-project.org</a>
-*   [CMake](http://www.kvirc.net/?id=install&lang=en#cmake) - <a>http://www.cmake.org</a>
-*   [C++ compiler](http://www.kvirc.net/?id=install&lang=en#cpp) - <a>http://gcc.gnu.org</a>
-*   [Pthread](http://www.kvirc.net/?id=install&lang=en#pthread)
-*   [Dynamic Linker](http://www.kvirc.net/?id=install&lang=en#dl)
-*   [KDE (Optional)](http://www.kvirc.net/?id=install&lang=en#kde) - <a>http://www.kde.org</a>
-*   [GNU gettext (Optional)](http://www.kvirc.net/?id=install&lang=en#gettext) - <a>http://www.gnu.org/software/gettext</a>
-*   [OpenSSL (Optional)](http://www.kvirc.net/?id=install&lang=en#ssl) - <a>http://www.openssl.org</a>
-*   [Perl (Optional)](http://www.kvirc.net/?id=install&lang=en#perl) - <a>http://www.perl.com</a>
-*   [Sound System](http://www.kvirc.net/?id=install&lang=en#sound)
+*   [Qt GUI Toolkit](https://github.com/kvirc/KVIrc/wiki/Installation#user-content-qt) - <a>https://www.qt.io/download-open-source</a>
+*   [CMake](https://github.com/kvirc/KVIrc/wiki/Installation#user-content-cmake) - <a>https://cmake.org/</a>
+*   [C++ compiler and Dynamic Linker](https://github.com/kvirc/KVIrc/wiki/Installation#user-content-cpp) - <a>https://gcc.gnu.org/</a>
+*   [KDE (Optional)](https://github.com/kvirc/KVIrc/wiki/Installation#user-content-kde) - <a>https://kde.org/</a>
+*   [GNU gettext (Optional)](https://github.com/kvirc/KVIrc/wiki/Installation#user-content-gettext) - <a>https://www.gnu.org/software/gettext/</a>
+*   [Enchant (Optional)](https://github.com/kvirc/KVIrc/wiki/Installation#user-content-enchant) - <a>https://abiword.github.io/enchant</a>
+*   [OpenSSL (Optional)](https://github.com/kvirc/KVIrc/wiki/Installation#user-content-ssl) - <a>https://www.openssl.org/</a>
+*   [Perl (Optional)](https://github.com/kvirc/KVIrc/wiki/Installation#user-content-perl) - <a>https://www.perl.org/</a>
+*   [Python (Optional)](https://github.com/kvirc/KVIrc/wiki/Installation#user-content-python) - <a>https://www.python.org/</a>
+*   [Sound System](https://github.com/kvirc/KVIrc/wiki/Installation#user-content-sound)
 
 <a name="qt"></a>
 
@@ -34,15 +34,15 @@ In order to compile KVIrc you need at least these software libraries:
 
 If your distro has KDE installed then Qt is already installed. If not, simply install Qt from your distro's repositories.
 
-If CMake can't find the Qt libraries, make sure that the environment variable $QTDIR points to the right location. This will help in finding the correct version of Qt.
+If CMake can't find the Qt libraries, make sure that the environment variable $QT5DIR points to the right location. This will help in finding the correct version of Qt.
 
 You might eventually set it with the command:
 
-    # export QTDIR="your Qt dir"
+    # export QT5DIR="your Qt dir"
 
-On my system qt is installed in /usr/lib64/qt so I execute:
+On my system qt is installed in /usr/lib64/qt5 so I execute:
 
-    # export QTDIR=/usr/lib64/qt
+    # export QT5DIR=/usr/lib64/qt5
 
 To check you have the right version of Qt, simply run:
 
@@ -50,17 +50,17 @@ To check you have the right version of Qt, simply run:
 
 On my system the output is:
 
-    QMake version 2.01a
-    Using Qt version 4.7.2 in /usr/lib64/qt/lib
+    QMake version 3.1
+    Using Qt version 5.15.10 in /usr/lib64
 
-If you have multiple versions of Qt4 installed in your system and you want to use a specific version, exporting QTDIR won't suffice. Since the CMake module searching for Qt uses qmake itself to determine the Qt library dir, you can set your PATH to have CMake using using your preferred qmake version:
+If you have multiple versions of Qt5 installed in your system and you want to use a specific version, exporting QT5DIR won't suffice. Since the CMake module searching for Qt uses qmake itself to determine the Qt library dir, you can set your PATH to have CMake using using your preferred qmake version:
 
-    # PATH=/opt/qt4.7/bin/:$PATH cmake ..
+    # PATH=/opt/qt5.15.10/bin/:$PATH cmake ..
 
 Please note that compiling with KDE support enabled will force KVIrc to link against the Qt version that KDE is using, and this may lead to problems in linking. Disabling KDE support is the only known solution at the moment.
 Note also that you'll need to override the Qt libraries used when running KVIrc:
 
-    # LD_LIBRARY_PATH=/opt/qt4.7/lib/ kvirc
+    # LD_LIBRARY_PATH=/opt/qt5.15.10/lib/ kvirc
 
 <a name="cmake"></a>
 
@@ -73,7 +73,7 @@ To check which CMake you have, simply run
 
 On my system the output is:
 
-    cmake version 2.8.3
+    cmake version 3.27.1
 
 <a name="cpp"></a>
 
@@ -88,18 +88,10 @@ To check your gcc version, just run:
 
 ### **KDE (Optional)**
 
-If you want to compile the KDE integration support you obviously need KDE.
-The kdelibs package should suffice.
+If you want to compile the KDE integration support you obviously need KDE Frameworks.
+KVIrc currently can make use of the following frameworks: KF5::CoreAddons KF5::I18n KF5::XmlGui KF5::WindowSystem KF5::Notifications KF5::Service KF5::KIOCore KF5::KIOGui KF5::KIOWidgets KF5::Parts
 
-If CMake can't find your KDE installation, make sure that the environment variable $KDEDIR points to the right location.
-
-You can set it with the command:
-
-    # export KDEDIR="your KDE dir"
-
-In my case KDE is installed in /usr so I use:
-
-    # export KDEDIR=/usr
+Each frameworks provides the necessary modules needed by CMake to be correctly found.
 
 <a name="gettext"></a>
 
@@ -113,6 +105,15 @@ This is usually included in your distribution and is probably already installed.
 
 KVIrc will not complain if the command above is missing: it will just skip the creation of the translation files.
 If the command above fails then you need to install the gettext package if you want any language other than English.
+
+<a name="enchant"></a>
+
+### **Enchant (Optional)**
+
+If you want spell checking support then you need the enchant library. 
+This is usually included in your distribution and is probably already installed. You can check it by running:
+
+    #enchant-2 -v
 
 <a name="ssl"></a>
 
@@ -129,6 +130,12 @@ If you want to generate the on-line documentation you also need Perl: any versio
 If you want Perl scripting support to be compiled you need a working Perl installation. Your libperl.so MUST be compiled with the MULTIPLICITY option.
 You can check it with `perl -V`
 The way external software can embed Perl has changed between Perl version 5.8 and 5.10; KVIrc should play nice with Perl if >= 5.004, but 5.10 is strongly suggested, since future updates can break back compatibility.
+
+<a name="python"></a>
+
+### **Python (Optional)**
+
+If you want Python scripting support to be compiled you need a working Python installation.
 
 <a name="sound"></a>
 
@@ -151,8 +158,8 @@ On my system the output is:
 KVIrc uses CMake as its build system, so we have to use it to create the Makefile's rules for make program.
 To do it, we encourage the "out-of-source" building: build all files without dirtying the sources directory.
 
-    # mkdir release
-    # cd release
+    # mkdir build
+    # cd build
     # cmake [your options] ..
 
 In this way you have just created an out-of-source environment useful to have a clean working directory.
@@ -190,8 +197,6 @@ Here's a list with explanations:
     This will re-initialize the installation path to a good default.
     Following compilations should use the correct path value cached by CMake.
     This flag is useful to solve OS X install problems.
-*   `-DWANT_UNIVERSAL_BINARY` (default: OFF)
-    Enables or disables the compilation of universal binaries for the OS X platform.
 *   `-DWANT_PHONON` (default: ON)
     Enables or disables Phonon audio backend support.
 *   `-DWANT_OSS` (default: ON)
@@ -236,6 +241,8 @@ Here's a list with explanations:
     This option saves some KB of the KVIrc executable, so if you're really short in memory, you might use it, otherwise, IPC is a nice feature.
 *   `-DWANT_GETTEXT` (default: ON)
     Enables or disables the use of GetText to generate translation files.
+*   `-DWANT_SPELLCHECKER` (default: ON)
+    Enables or disables the use of Enchant for spellchecking support.
 *   `-DWANT_DOXYGEN` (default: ON)
     Enables or disables developers docs generation through Doxygen.
 *   `-DWANT_GSM` (default: ON)
@@ -282,9 +289,9 @@ Here's a list with explanations:
 The CMake build system provide also an interactive mode to configure the environment before compiling.
 Again, we encourage the "out-of-source" building: build all files without dirtying the sources directory.
 
-    # mkdir release
-    # cd release
-    # ccmake ..
+    # mkdir build
+    # cd build
+    # cmake ..
 
 Now you're in interactive mode, just follow the instructions on screen to configure your compilation environment.
 
@@ -314,9 +321,6 @@ Make sure that /usr/local/lib is in your /etc/ld.so.conf, otherwise KVIrc will f
     # echo "/usr/local/lib" >> /etc/ld.so.conf
     # ldconfig
 
-If you have decided to use the KDE support the installation might have placed all these files in your $KDEDIR tree instead of /usr/local.
-In this case you should be OK since KDE requires its library dir to be in /etc/ld.so.conf
-
 <a name="compile-mac"></a>
 
 # Compiling on macOS
@@ -333,7 +337,7 @@ See the detailed guide [on our wiki](https://github.com/kvirc/KVIrc/wiki/Compili
 
 # Hacker-level Installation
 
-    # mkdir release && cd release
+    # mkdir build && cd build
     # cmake ..
     # make install
 
@@ -345,7 +349,7 @@ CMake supports DESTDIR argument.
 So, if you want to make a package for your distro, you simply have to pass it at "make install" stage: your install files will go to the chosen path.
 The syntax is:
 
-    # make install DESTDIR=/tmp/kvirc-4.0
+    # make install DESTDIR=/tmp/kvirc-5.0
 
 After this step, just follow your distribution's rules to make a good package for the distro you're running.
 
