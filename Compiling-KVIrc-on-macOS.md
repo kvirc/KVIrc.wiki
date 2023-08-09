@@ -1,10 +1,8 @@
 1. Install [Homebrew](http://brew.sh/) if you haven’t already. This will also install the _Xcode Command Line Tools_ (llvm/clang, make, etc). There’s no need to install Xcode from the App Store.
 
-2. Install CMake and Qt 5 from Homebrew.
+2. Install The prerequisites from Homebrew.
 
- 	`brew install cmake`
-
- 	`brew install qt5`
+ 	`brew install cmake enchant qt@5 openssl@3`
 
 3. Download the KVIrc sourcetree with Git and create a `build` folder as usual. Git was already installed alongside Homebrew.
 
@@ -19,3 +17,15 @@
 	`make install` creates an .app bundle in the `build` folder with all necessary dependencies. To launch it, double click it. To “install” it, drag it to the Applications folder, but this is not necessary.
 
 You can redistribute this bundle to other users and they’ll be able to install it right away. Remember, though, that an .app bundle is actually a folder, so you’ll need to compress it first. Right-clicking it and selecting “Compress” will be enough.
+
+6. Optional codesign:
+
+On recent macOS you'll need to codesign the application (and its libraries) in order to be able to run it.
+The following script should take care of that:
+
+```
+find . -iname '*framework' -type d | while read dir; do codesign --force --deep -s - $dir; done find . -iname '*dylib' | while read dir; do codesign --force --deep -s - $dir; done codesign --force --deep -s - KVIrc.app
+```
+
+Please consult https://github.com/kvirc/KVIrc/issues/2529 for more information on the codesign step.
+
