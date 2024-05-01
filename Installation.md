@@ -226,10 +226,14 @@ Here's a list with explanations:
     It is cool-looking but usually eats some memory and makes the executable slightly bigger, when enabled. Especially when moving objects around, CPU consumption may get high as well.
     You can thus disable transparency here.
 *   `-DWANT_PERL` (default: ON)
-    Enables or disables Perl support.
+    Enables or disables Perl scripting support.
     You will not be able to use Perl scripts inside of KVIrc.
     You still can execute Perl scripts outside of KVIrc, i.e. with the exec() command.
-    Note that Perl support will be checked anyway, and used to generate the documentation if present.
+    To completely disable Perl checks and usage, you need to also disable WANT_PERL_DOCS.
+*   `-DWANT_PERL_DOCS` (default: ON)
+    Enables or disables documentation generation using Perl.
+    CMake won't run the Perl script used to generate html pages used in KVIrc's internal help.
+    To completely disable Perl checks and usage, you need to also disable WANT_PERL.
 *   `-DWANT_PYTHON` (default: ON)
     Enables or disables python support.
     You will not be able to use python scripts inside of KVIrc.
