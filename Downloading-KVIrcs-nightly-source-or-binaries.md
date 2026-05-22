@@ -1,3 +1,16 @@
+# Stable releases
+## Prebuilt binaries
+
+| OS                          | Details                                                                  |
+| :-------------------------: | :----------------------------------------------------------------------: |
+| ![img-windows][img-windows] | https://github.com/kvirc/KVIrc/releases/latest                           | 
+| ![img-apple][img-apple]     | https://github.com/kvirc/KVIrc/releases/latest                           | 
+| ![img-ubuntu][img-ubuntu]   | ```apt install kvirc```                                                  |
+| ![img-debian][img-debian]   | ```apt install kvirc```                                                  |
+| ![img-linux][img-linux]     | Look for KVIrc in your preferred distro package manager                  |
+| ![img-freebsd][img-freebsd] | ```pkg install kvirc```                                                  |
+
+# Nightly builds
 ## Prebuilt binaries
 
 | OS                          | Details                                                                  |
@@ -60,6 +73,8 @@ Alternatively if you are familiar with source code packaging and providing / mai
 
 [img-apple]: https://github.com/kvirc/KVIrc/wiki/images/apple.png
 [img-debian]: https://github.com/kvirc/KVIrc/wiki/images/debian.png
+[img-freebsd]: https://github.com/kvirc/KVIrc/wiki/images/freebsd.png
+[img-linux]: https://github.com/kvirc/KVIrc/wiki/images/linux.png
 [img-nightly]: https://github.com/kvirc/KVIrc/wiki/images/nightly.png
 [img-ubuntu]: https://github.com/kvirc/KVIrc/wiki/images/ubuntu.png
 [img-windows]: https://github.com/kvirc/KVIrc/wiki/images/windows.png
