@@ -4,7 +4,7 @@
 | OS                          | Details                                                                  |
 | :-------------------------: | :----------------------------------------------------------------------: |
 | ![img-windows][img-windows] | https://github.com/kvirc/KVIrc/releases/latest                           | 
-| ![img-apple][img-apple]     | https://github.com/kvirc/KVIrc/releases/latest                           | 
+| ![img-apple][img-apple]     | https://github.com/kvirc/KVIrc/releases/latest <br> Homebrew tap: https://github.com/kvirc/homebrew-kvirc                          | 
 | ![img-ubuntu][img-ubuntu]   | ```apt install kvirc```                                                  |
 | ![img-debian][img-debian]   | ```apt install kvirc```                                                  |
 | ![img-linux][img-linux]     | Look for KVIrc in your preferred distro package manager                  |
